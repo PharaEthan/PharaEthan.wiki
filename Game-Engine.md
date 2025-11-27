@@ -28,4 +28,8 @@ Volumes:
 
 ---
 
+## Others
+
+[Game Developer Roadmap](https://roadmap.sh/game-developer)
+
 <img width="1296" height="1728" alt="image" src="https://github.com/user-attachments/assets/24b305a0-282f-40f4-9138-edc9b6853915" />
