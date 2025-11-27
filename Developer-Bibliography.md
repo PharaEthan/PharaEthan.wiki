@@ -12,5 +12,6 @@ I’ve organized everything into categories so you can quickly navigate to topic
 
 Click on a category to explore:
 - [Game Engine](https://github.com/PharaEthan/PharaEthan/wiki/Game-Engine) — Engine architecture, systems design, tools, and frameworks.
+- [Networking](https://github.com/PharaEthan/PharaEthan/wiki/Networking)
 
 > Additional categories may be added as my studies and experiments expand.
